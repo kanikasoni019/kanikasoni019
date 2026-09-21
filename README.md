@@ -12,96 +12,135 @@
 
 </div>
 
+---
 
 ## 👩‍💻 About
 
 CSE-AI student at IGDTUW focused on building and deploying machine learning and full-stack applications.
 
-I work on turning ML models into usable, real-world software systems.
+I enjoy turning ML models and AI ideas into practical, usable software systems.
 
 ---
 
 ## 🎯 Focus Areas
 
-- Machine Learning (Regression, Classification, Model Development)
-- Natural Language Processing (NLP, LLM Integration)
-- Computer Vision (OpenCV, Object Detection)
-- Full Stack Development (Flask, React, REST APIs)
-- Model Deployment & Backend Systems
+* Machine Learning — Regression, Classification, Model Development
+* Natural Language Processing — NLP, LLM Integration
+* Computer Vision — OpenCV, Object Detection
+* Full-Stack Development — Flask, React, REST APIs
+* Model Deployment & Backend Systems
+* AI & Cybersecurity Applications
 
 ---
 
 ## 🚀 Projects
 
-### 🧠 AI LifePath Mentor
-https://ai-lifepath-mentor-8j8b.onrender.com/
+### 🛡️ ScamShield AI
 
-- AI-based career guidance system generating personalized roadmaps  
-- LLM-powered resume analysis and skill gap detection  
-- End-to-end Flask backend with deployed architecture  
+https://scamshield-defense.vercel.app/
+
+* AI cybersecurity system for detecting phishing attempts, scam messages, and malicious URLs
+* Performs threat analysis and risk scoring to identify potentially harmful content
+* Provides a security-focused dashboard for presenting threat information
 
 ---
 
 ### 🎥 AI Smart Surveillance System
+
 https://ai-smart-surveillance-system-6ixt.vercel.app/
 
-- Real-time object detection and monitoring system  
-- OpenCV-based computer vision pipeline  
-- Live dashboard for surveillance alerts  
+* Real-time computer vision system for multi-class object detection and anomaly recognition
+* Built an OpenCV-based detection pipeline for monitoring activities
+* Developed a dashboard for real-time video visualization and security alerts
+
+---
+
+### 🧠 AI LifePath Mentor
+
+https://ai-lifepath-mentor-8j8b.onrender.com/
+
+* AI-based career guidance system generating personalized roadmaps based on user skills
+* LLM-powered conversational system for skill-gap analysis and resume optimization
+* Built with Flask and React with a deployed backend architecture
 
 ---
 
 ### 📖 RootPrints
+
 https://rootprints-ty.onrender.com
 
-- NLP-based storytelling platform  
-- Generates contextual narratives using AI models  
-- Backend designed for scalable content generation  
-
----
-
-### 🛡️ ScamShield AI
-https://scamshield-defense.vercel.app/
-
-- AI system for detecting phishing attempts and scam content  
-- URL and message risk analysis engine  
-- Real-time threat scoring to improve online safety  
+* NLP-based cultural storytelling platform
+* Generates contextual narratives using AI models
+* Designed a Flask-based backend for AI-powered content generation
 
 ---
 
 ## 💼 Experience
 
-**Machine Learning Intern — IGDTUW (2025)**  
-- Built predictive pricing model using regression techniques  
-- Improved model performance through feature engineering and preprocessing  
-- Worked on real-world datasets and ML pipelines  
+**Software Development Intern — Login2Xplore (2026)**
+
+* Working with Java and core software development concepts including OOP, Collections, multithreading, and file handling
+* Gaining hands-on experience with web technologies, databases, and practical software development workflows
+* Applying programming concepts through assigned development tasks
+
+**Machine Learning Research Intern — IGDTUW (2026)**
+
+* Conducting research on short-term urban traffic flow forecasting for metropolitan Indian cities
+* Developing and comparing ML models across 5–30 minute prediction horizons
+* Working on data preprocessing, feature engineering, and model training for forecasting
+
+**Python & Machine Learning Intern — IGDTUW (May–July 2025)**
+
+* Built a dynamic pricing model using Python and scikit-learn
+* Applied data preprocessing, feature engineering, and regression techniques
+* Improved prediction accuracy by approximately 15%
 
 ---
 
 ## 🛠️ Technical Skills
 
-Python • C++ • JavaScript • Flask • React • OpenCV • NLP • LLM APIs • SQL • MongoDB • Supabase • REST APIs • Git • Machine Learning
+**Languages:** Python • C++ • Java • SQL
+
+**Frameworks & Libraries:** React • Flask • Tailwind CSS • scikit-learn • OpenCV • NumPy • Pandas
+
+**AI/ML:** Machine Learning • Computer Vision • NLP • LLM Integration
+
+**Databases & Tools:** MongoDB • Supabase • Git • GitHub • GitHub Actions • Postman • VS Code • Vercel
+
+**Core Concepts:** DSA • OOP • DBMS • Operating Systems • Computer Networks
 
 ---
 
 ## 🏆 Achievements
 
-- Gold Medal — Open Delhi & NCR Karate Championship  
-- Finalist — Accessibility Ideathon, IIT Madras (Shaastra 2026)  
-- Social Summer of Code Contributor  
-- Tech Contributor Award — CSSSOC 2025  
-- Campus Ambassador — GSSSOC 2025  
+* 🥇 Gold Medalist — Delhi & NCR PFKAI Karate Championship
+* 🏅 Finalist — Enable Accessibility Ideathon, IIT Madras (Shaastra & E-Summit 2026)
+* 🌐 Google Student Ambassador — 2026
+* 💻 Campus Ambassador — GirlScript Summer of Code (GSSOC) 2025
+* 🏆 Tech Contributors Award — CSSSOC 2025
+* 🌱 Active Open-Source Contributor — Social Summer of Code (SSOC)
 
 ---
 
-## 📫 Contact
+## 📜 Certifications
 
-Email: ks1982006@gmail.com  
-LinkedIn: https://www.linkedin.com/in/kanika-soni-01a302329  
-GitHub: https://github.com/kanikasoni019  
+* CyberGyan — Cybersecurity Virtual Internship (2025)
+* AWS — Cloud Technical Essentials (2025)
+* Cisco Networking Academy — Introduction to Modern AI (2025)
+* Microsoft — Build a Computer Vision App with Azure Cognitive Services (2025)
+* Coursera — Build a Machine Learning Web App with Streamlit (2025)
 
 ---
 
-> AI Engineer focused on building and deploying machine learning systems and full-stack applications with real-world impact.
+## 📫 Connect With Me
+
+📧 **Email:** [ks1982006@gmail.com](mailto:ks1982006@gmail.com)
+💼 **LinkedIn:** https://www.linkedin.com/in/kanika-soni-01a302329
+💻 **GitHub:** https://github.com/kanikasoni019
+🧩 **LeetCode:** https://leetcode.com/u/kanikasoni019/
+
+---
+
+> AI Engineer focused on building and deploying machine learning systems, AI applications, and practical full-stack solutions.
 
 ---
