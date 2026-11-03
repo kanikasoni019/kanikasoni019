@@ -162,10 +162,6 @@ An AI-powered career guidance platform that helps users explore career paths bas
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kanikasoni019&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanikasoni019&layout=compact&theme=tokyonight&hide_border=true" />
-
 <img src="https://streak-stats.demolab.com?user=kanikasoni019&theme=tokyonight&hide_border=true" />
 
 </div>
