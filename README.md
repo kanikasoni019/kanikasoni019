@@ -4,6 +4,14 @@
 
 ### Exploring AI & Building Software | CSE-AI @ IGDTUW
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&lines=Exploring+AI+%26+Machine+Learning;Building+Full-Stack+Applications;Turning+Ideas+Into+Working+Software" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kanikasoni019&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
+
 Building practical applications using Machine Learning, Computer Vision, NLP and modern web technologies.
 
 <p>
