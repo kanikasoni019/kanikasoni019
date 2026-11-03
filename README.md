@@ -1,146 +1,181 @@
 <div align="center">
 
-# 🚀 Kanika | AI Engineer • Full-Stack Developer
+# Hi, I'm Kanika!
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=AI+Engineer;Full+Stack+Developer;Building+and+Deploying+ML+Systems;LLM+%26+AI+Applications" />
+### Exploring AI & Building Software | CSE-AI @ IGDTUW
+
+Building practical applications using Machine Learning, Computer Vision, NLP and modern web technologies.
 
 <p>
-  <img src="https://img.shields.io/badge/AI%20Engineer-ML%20%7C%20NLP%20%7C%20CV-00F5FF?style=for-the-badge&logo=ai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Full%20Stack-Flask%20%7C%20React-4FACFE?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Problem%20Solver-DSA-ff9800?style=for-the-badge"/>
+  <a href="https://github.com/kanikasoni019">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/kanika-soni-01a302329">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin" />
+  </a>
+  <a href="https://leetcode.com/u/kanikasoni019/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat&logo=leetcode&logoColor=black" />
+  </a>
 </p>
 
 </div>
 
 ---
 
-## 👩‍💻 About
+## About Me
 
-CSE-AI student at IGDTUW focused on building and deploying machine learning and full-stack applications.
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence at **Indira Gandhi Delhi Technical University for Women (IGDTUW)**.
 
-I enjoy turning ML models and AI ideas into practical, usable software systems.
+I enjoy working at the intersection of AI and software development, particularly building applications that turn machine learning models and AI capabilities into practical solutions.
 
----
+* Pursuing B.Tech in CSE – Artificial Intelligence (2024–2028).
+* Interested in Machine Learning, Computer Vision, NLP and LLM-based applications.
+* Experienced in developing full-stack applications using Python, Flask and React.
+* Worked on ML-based urban traffic forecasting as part of a university research internship.
+* Actively practicing Data Structures and Algorithms.
 
-## 🎯 Focus Areas
+## Technical Skills
 
-* Machine Learning — Regression, Classification, Model Development
-* Natural Language Processing — NLP, LLM Integration
-* Computer Vision — OpenCV, Object Detection
-* Full-Stack Development — Flask, React, REST APIs
-* Model Deployment & Backend Systems
-* AI & Cybersecurity Applications
+**Programming Languages**
 
----
+C++ | Java | Python | SQL
 
-## 🚀 Projects
+**AI & Machine Learning**
 
-### 🛡️ ScamShield AI
+Machine Learning | Scikit-learn | Computer Vision | OpenCV | NLP | LLM Integration | NumPy | Pandas
 
-https://scamshield-defense.vercel.app/
+**Web Development**
 
-* AI cybersecurity system for detecting phishing attempts, scam messages, and malicious URLs
-* Performs threat analysis and risk scoring to identify potentially harmful content
-* Provides a security-focused dashboard for presenting threat information
+React | Flask | Tailwind CSS | REST APIs
 
----
+**Databases & Developer Tools**
 
-### 🎥 AI Smart Surveillance System
+MongoDB | Supabase | Git | GitHub | GitHub Actions | Postman | VS Code | Vercel
 
-https://ai-smart-surveillance-system-6ixt.vercel.app/
+**Core Computer Science**
 
-* Real-time computer vision system for multi-class object detection and anomaly recognition
-* Built an OpenCV-based detection pipeline for monitoring activities
-* Developed a dashboard for real-time video visualization and security alerts
+Data Structures & Algorithms | OOP | DBMS | Operating Systems | Computer Networks
 
 ---
 
-### 🧠 AI LifePath Mentor
+## Featured Projects
 
-https://ai-lifepath-mentor-8j8b.onrender.com/
+### 1. ScamShield AI
 
-* AI-based career guidance system generating personalized roadmaps based on user skills
-* LLM-powered conversational system for skill-gap analysis and resume optimization
-* Built with Flask and React with a deployed backend architecture
+**React | TypeScript | Tailwind CSS | Groq (Llama 3.1 8B) | Supabase**
 
----
+An AI-powered cybersecurity application designed to identify potential online threats.
 
-### 📖 RootPrints
+* Developed threat analysis capabilities for phishing attempts, suspicious messages and malicious URLs.
+* Integrated LLM-based analysis to identify potentially harmful content.
+* Built a risk-scoring dashboard to present threat assessments.
+* Implemented a community-driven scam-reporting workflow.
 
-https://rootprints-ty.onrender.com
+**Live Demo:** [ScamShield AI](https://scamshield-defense.vercel.app/)
 
-* NLP-based cultural storytelling platform
-* Generates contextual narratives using AI models
-* Designed a Flask-based backend for AI-powered content generation
+### 2. AI Smart Surveillance System
 
----
+**React | Flask | OpenCV**
 
-## 💼 Experience
+A computer vision-based surveillance application for monitoring video feeds and identifying suspicious activities.
 
-**Software Development Intern — Login2Xplore (2026)**
+* Developed an OpenCV-based pipeline supporting multi-class object detection and anomaly recognition.
+* Integrated live video monitoring and visualization.
+* Built a React and Flask dashboard with automated security alerts.
 
-* Working with Java and core software development concepts including OOP, Collections, multithreading, and file handling
-* Gaining hands-on experience with web technologies, databases, and practical software development workflows
-* Applying programming concepts through assigned development tasks
+**Live Demo:** [AI Smart Surveillance](https://ai-smart-surveillance-system-6ixt.vercel.app/)
 
-**Machine Learning Research Intern — IGDTUW (2026)**
+### 3. AI LifePath Mentor
 
-* Conducting research on short-term urban traffic flow forecasting for metropolitan Indian cities
-* Developing and comparing ML models across 5–30 minute prediction horizons
-* Working on data preprocessing, feature engineering, and model training for forecasting
+**Python | Flask | React | LLM APIs**
 
-**Python & Machine Learning Intern — IGDTUW (May–July 2025)**
+An AI-powered career guidance platform that helps users explore career paths based on their skills and interests.
 
-* Built a dynamic pricing model using Python and scikit-learn
-* Applied data preprocessing, feature engineering, and regression techniques
-* Improved prediction accuracy by approximately 15%
+* Developed a full-stack application with Flask backend and React frontend.
+* Integrated LLM-powered conversational functionality for personalized career guidance.
+* Implemented skill-gap analysis and resume optimization features.
+* Generated personalized career roadmaps based on user skill inputs.
 
----
-
-## 🛠️ Technical Skills
-
-**Languages:** Python • C++ • Java • SQL
-
-**Frameworks & Libraries:** React • Flask • Tailwind CSS • scikit-learn • OpenCV • NumPy • Pandas
-
-**AI/ML:** Machine Learning • Computer Vision • NLP • LLM Integration
-
-**Databases & Tools:** MongoDB • Supabase • Git • GitHub • GitHub Actions • Postman • VS Code • Vercel
-
-**Core Concepts:** DSA • OOP • DBMS • Operating Systems • Computer Networks
+**Live Demo:** [AI LifePath Mentor](https://ai-lifepath-mentor-8j8b.onrender.com/)
 
 ---
 
-## 🏆 Achievements
+## Experience
 
-* 🥇 Gold Medalist — Delhi & NCR PFKAI Karate Championship
-* 🏅 Finalist — Enable Accessibility Ideathon, IIT Madras (Shaastra & E-Summit 2026)
-* 🌐 Google Student Ambassador — 2026
-* 💻 Campus Ambassador — GirlScript Summer of Code (GSSOC) 2025
-* 🏆 Tech Contributors Award — CSSSOC 2025
-* 🌱 Active Open-Source Contributor — Social Summer of Code (SSOC)
+### Machine Learning Research Trainee
+
+**IGDTUW | Summer Research Internship | 2026**
+
+* Working on short-term urban traffic flow forecasting for metropolitan Indian cities.
+* Developing supervised ML pipelines for 5, 15 and 30-minute prediction horizons.
+* Engineering temporal and lag-based features to capture traffic patterns.
+* Implementing and comparing Random Forest, XGBoost and Support Vector Regression models.
+* Evaluating models using MAE, RMSE and R², with SUMO-based validation planned.
+
+### Software Development Intern
+
+**Login2Xplore | 2026**
+
+* Completed hands-on Java training covering OOP, Collections, multithreading and file handling.
+* Practiced programming concepts through coding exercises in NetBeans.
+* Completed the JsonPowerDB Beginner program and associated micro-internship tasks.
+
+### Python & Machine Learning Intern
+
+**IGDTUW | May – July 2025**
+
+* Developed a dynamic pricing prediction model using Python and Scikit-learn.
+* Applied data preprocessing, feature engineering and regression techniques.
+* Improved prediction accuracy by approximately 15% over the baseline.
+
+---
+
+## Achievements & Activities
+
+* **LeetCode:** Solved 190+ problems, including 97 Medium and 17 Hard; earned the 100-Day Badge (2026).
+* **Ideathon Finalist:** Enable: An Accessibility Ideathon, IIT Madras (Shaastra & E-Summit 2026) – developed an accessible banking app concept.
+* **Hackathons:** Participated in 5+ hackathons and ideathons, including HP Power Lab 2.0, Adobe, Logitech Women Who Master, IdeaGen and Bharat Academix CodeQuest.
+* **Google Student Ambassador:** 2026.
+* **Campus Ambassador:** GirlScript Summer of Code (GSSoC), 2025.
+* **Tech Contributors Award:** CSSSOC 2025.
+* **Gold Medalist:** Delhi & NCR PFKAI Karate Championship.
 
 ---
 
-## 📜 Certifications
+## Certifications
 
-* CyberGyan — Cybersecurity Virtual Internship (2025)
-* AWS — Cloud Technical Essentials (2025)
-* Cisco Networking Academy — Introduction to Modern AI (2025)
-* Microsoft — Build a Computer Vision App with Azure Cognitive Services (2025)
-* Coursera — Build a Machine Learning Web App with Streamlit (2025)
-
----
-
-## 📫 Connect With Me
-
-📧 **Email:** [ks1982006@gmail.com](mailto:ks1982006@gmail.com)
-💼 **LinkedIn:** https://www.linkedin.com/in/kanika-soni-01a302329
-💻 **GitHub:** https://github.com/kanikasoni019
-🧩 **LeetCode:** https://leetcode.com/u/kanikasoni019/
+* **Microsoft & EY:** AI Skills Passport (2026)
+* **Microsoft:** Build a Computer Vision App with Azure Cognitive Services (2025)
+* **AWS:** Cloud Technical Essentials (2025)
+* **Login2Xplore:** JsonPowerDB Beginner (2026)
 
 ---
 
-> AI Engineer focused on building and deploying machine learning systems, AI applications, and practical full-stack solutions.
+## GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kanikasoni019&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanikasoni019&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=kanikasoni019&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
+
+## Let's Connect
+
+* **Email:** [ks1982006@gmail.com](mailto:ks1982006@gmail.com)
+* **LinkedIn:** [Kanika](https://www.linkedin.com/in/kanika-soni-01a302329)
+* **GitHub:** [kanikasoni019](https://github.com/kanikasoni019)
+* **LeetCode:** [kanikasoni019](https://leetcode.com/u/kanikasoni019/)
+
+---
+
+<div align="center">
+
+*Curious about how things work, interested in solving real problems, and always finding something new to build.*
+
+</div>
