@@ -23,65 +23,32 @@
 
 ---
 
-## Quick Snapshot
+## About
 
-| | |
-|---|---|
-| 🎓 **Education** | B.Tech, CSE (Artificial Intelligence), IGDTUW, New Delhi (2024-2028) |
-| 📊 **CGPA** | 8.73 / 10 |
-| 💼 **Experience** | 3 internships/traineeships: Login2Xplore, IGDTUW Research Internship, IGDTUW Python & ML Internship |
-| 🧩 **Focus areas** | Machine Learning, Computer Vision, NLP, LLM applications, full-stack development |
-| 🏆 **Highlights** | IIT Madras ideathon finalist, 10+ hackathons, 200+ LeetCode problems, Google Student Ambassador |
-| 📍 **Location** | New Delhi, India |
+I am a B.Tech student (2024-2028) specializing in Artificial Intelligence at Indira Gandhi Delhi Technical University for Women. I build applications that turn machine learning models and AI capabilities into practical tools, including AI-powered web apps and a security-focused research prototype.
+
+I gained hands-on experience through research and software development internships, and I regularly practice Data Structures and Algorithms while building projects that strengthen my skills in AI and full-stack development.
 
 ---
 
-## About Me
-
-I'm a Computer Science student specializing in Artificial Intelligence. I like turning machine learning models and AI capabilities into practical applications that people can actually use, from AI-powered web apps to a security-focused research prototype.
-
-**What I'm working on:** AI-powered full-stack applications, and sharpening my Data Structures and Algorithms.
-
-**What I'm looking for:** an internship where I can build real products, work with AI/ML or full-stack teams, and learn from experienced engineers.
-
----
-
-## Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logoColor=white)
+## Technical Skills
 
 | Area | Skills |
 |---|---|
 | **Languages** | C++, Java, Python, SQL |
-| **AI / ML** | Machine Learning, Scikit-learn, Computer Vision, NLP, LLM Integration, Image Processing |
-| **Data** | NumPy, Pandas, Matplotlib, Data Analysis, Data Visualization, PostgreSQL |
-| **Web & Desktop** | React, Flask, Tailwind CSS, REST APIs, Tkinter |
-| **Security** | Cryptography (AES), Image Encryption |
+| **AI / ML** | Machine Learning, Computer Vision, Natural Language Processing (NLP), LLM Integration |
+| **Data & Analytics** | SQL, PostgreSQL, Pandas, NumPy, Data Validation, Data Analysis, Data Visualization |
+| **Frameworks & Libraries** | React, Flask, Tailwind CSS, Scikit-learn, OpenCV |
+| **Databases & Tools** | MongoDB, Supabase, PostgreSQL, Git, GitHub, GitHub Actions, Postman, VS Code, Vercel |
 | **Cloud** | AWS (Cloud Technical Essentials), Microsoft Azure (Cognitive Services) |
-| **Tools** | Git, GitHub, GitHub Actions, Postman, VS Code, Vercel, MongoDB, Supabase |
-| **CS Fundamentals** | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks |
+| **Core Concepts** | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks |
 
 ---
 
 ## Featured Projects
 
-### 🛡️ ScamShield AI
-**React · TypeScript · Tailwind CSS · Groq (Llama 3.1 8B) · Supabase**
+### ScamShield AI
+*React · TypeScript · Tailwind CSS · Groq (Llama 3.1 8B) · Supabase*
 
 An AI-powered web app that checks messages and links for scams and tells users why something looks suspicious.
 
@@ -89,10 +56,10 @@ An AI-powered web app that checks messages and links for scams and tells users w
 * Shows a risk score and a plain-language explanation of the red flags.
 * Includes a community scam-reporting workflow and a threat dashboard.
 
-🔗 [Live Demo](https://scamshield-defense.vercel.app/)
+[Live Demo](https://scamshield-defense.vercel.app/) | [GitHub](https://github.com/kanikasoni019/scamshield-defense)
 
-### 🧭 AI LifePath Mentor
-**Python · Flask · React · LLM APIs**
+### AI LifePath Mentor
+*Python · Flask · React · LLM APIs*
 
 An AI career-guidance platform that turns a user's skills and goals into a personalized roadmap.
 
@@ -100,10 +67,10 @@ An AI career-guidance platform that turns a user's skills and goals into a perso
 * LLM-powered mentor chatbot for skill-gap analysis and resume and job-path suggestions.
 * Generates step-by-step career roadmaps with a progress-tracking dashboard.
 
-🔗 [Live Demo](https://ai-lifepath-mentor-8j8b.onrender.com/)
+[Live Demo](https://ai-lifepath-mentor-8j8b.onrender.com/) | [GitHub](https://github.com/kanikasoni019/AI-LifePath-Mentor)
 
-### 🔐 Image Encryption & Decryption (AES + Cellular Automata + Pixel Shuffling)
-**Python · Tkinter · NumPy · Pillow · Matplotlib · cryptography**
+### Image Encryption & Decryption (AES + Cellular Automata + Pixel Shuffling)
+*Python · Tkinter · NumPy · Pillow · Matplotlib · cryptography*
 
 A desktop dashboard that hides an image as noise in three stages and recovers it exactly with the right key.
 
@@ -112,62 +79,39 @@ A desktop dashboard that hides an image as noise in three stages and recovers it
 * Correlation dropped from about 0.98 to about 0.01 and entropy reached about 8.0 on test images.
 * Automated tests confirm exact image recovery.
 
-🔗 [Source Code](https://github.com/kanikasoni019/image-encryption-aes-ca-shuffling)
+[Source Code](https://github.com/kanikasoni019/image-encryption-aes-ca-shuffling)
 
 ---
 
 ## Experience
 
-**Software Development Trainee** · Login2Xplore · *Sep 2026, Remote*
-* Completed hands-on Java training covering OOP, Collections, multithreading and file handling.
-* Practiced through coding exercises in NetBeans and completed the JsonPowerDB Beginner program and micro-internship tasks.
+**Software Development Trainee**, Login2Xplore (Remote, Indore) | Sep 2026
+* Completed hands-on Java training (OOP, Collections, multithreading, file handling) with coding exercises in NetBeans, working in a remote desktop lab environment.
+* Completed the JsonPowerDB Beginner program and micro-internship tasks on the Login2Xplore labs platform.
 
-**Research Intern (Image Encryption & Security)** · IGDTUW · *Summer 2026*
-* Built a Python/Tkinter dashboard prototype for a hybrid image-encryption pipeline with encryption, decryption and wrong-key testing.
-* Built analysis views (histograms, pixel correlation, entropy) and automated round-trip tests to validate results.
+**Research Intern (Image Encryption & Security)**, IGDTUW, New Delhi | Summer Research Internship, Jun - Aug 2026
+* Built a Python/Tkinter dashboard prototype for a hybrid image-encryption pipeline (pixel shuffling, Cellular Automata and AES-128) with key-based encryption, decryption and wrong-key testing.
+* Built analysis views (histograms, neighbouring-pixel correlation, entropy and a step-by-step workflow of all 8 stages) and automated round-trip tests confirming exact image recovery.
 
-**Python & Machine Learning Intern** · IGDTUW · *May - July 2025*
-* Built a dynamic pricing model in Python with Scikit-learn, improving prediction accuracy by about 15% over the baseline.
-* Applied data preprocessing, feature engineering and regression techniques.
-
----
-
-## Achievements
-
-* 🏆 **Finalist**, Enable: An Accessibility Ideathon, IIT Madras (Shaastra & E-Summit 2026): accessible banking app concept
-* 💻 **LeetCode:** 200+ problems solved; 100-Day Badge (2026)
-* 🚀 **Hackathons:** 10+ hackathons and ideathons, including HP Power Lab 2.0, Adobe, Logitech Women Who Master, IdeaGen and Bharat Academix CodeQuest
-* 🌟 **Google Student Ambassador** (2026) · **GSSoC Campus Ambassador** (2025)
-* 🎖️ **Tech Contributors Award:** CSSSOC 2025
-* 🥇 **Gold Medalist:** Delhi & NCR PFKAI Karate Championship
+**Python & Machine Learning Intern**, IGDTUW, New Delhi | May - July 2025
+* Built a dynamic pricing model in Python with Scikit-learn, improving prediction accuracy by about 15% over the baseline model.
+* Applied data preprocessing, feature engineering and regression techniques to optimize pricing predictions.
 
 ---
 
-## Certifications
+## Achievements & Leadership
 
-* **Microsoft & EY:** AI Skills Passport (2026)
-* **Microsoft:** Build a Computer Vision App with Azure Cognitive Services (2025)
-* **AWS:** Cloud Technical Essentials (2025)
-* **Login2Xplore:** JsonPowerDB Beginner (2026)
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=kanikasoni019&theme=tokyonight&hide_border=true" />
-
-</div>
+* 200+ Data Structures and Algorithms problems solved; 100-Day Badge (2026)
+* Finalist, Enable: An Accessibility Ideathon, IIT Madras (Shaastra & E-Summit 2026): accessible banking app
+* Google Student Ambassador (2026); GSSoC Campus Ambassador (2025)
+* Tech Contributors Award, CSSSOC 2025
+* Gold Medalist, Delhi & NCR PFKAI Karate Championship
 
 ---
 
-## Let's Connect
+## Certifications | [Verify](https://drive.google.com/drive/folders/1jy91_aHwzXtBq75uACiZ_APOZEq6IWpb?usp=sharing)
 
-📧 [ks1982006@gmail.com](mailto:ks1982006@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/kanika-soni-01a302329) · 🧩 [LeetCode](https://leetcode.com/u/kanikasoni019/)
-
-<div align="center">
-
-*Curious about how things work, interested in solving real problems, and always finding something new to build.*
-
-</div>
+* Microsoft & EY: AI Skills Passport (2026)
+* Microsoft: Build a Computer Vision App with Azure Cognitive Services (2025)
+* AWS: Cloud Technical Essentials (2025)
+* Login2Xplore: JsonPowerDB Beginner (2026)
