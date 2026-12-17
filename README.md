@@ -79,7 +79,7 @@ A desktop dashboard that hides an image as noise in three stages and recovers it
 * Correlation dropped from about 0.98 to about 0.01 and entropy reached about 8.0 on test images.
 * Automated tests confirm exact image recovery.
 
-[Source Code](https://github.com/kanikasoni019/image-encryption-aes-ca-shuffling)
+[Live Demo](https://www.youtube.com/watch?v=OnOC4Zd7J4g) | [Source Code](https://github.com/kanikasoni019/image-encryption-aes-ca-shuffling)
 
 ---
 
