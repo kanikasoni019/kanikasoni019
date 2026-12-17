@@ -58,17 +58,6 @@ An AI-powered web app that checks messages and links for scams and tells users w
 
 [Live Demo](https://www.youtube.com/watch?v=3v3FWScCv_Y) | [GitHub](https://github.com/kanikasoni019/scamshield-defense)
 
-### AI LifePath Mentor
-*Python · Flask · React · LLM APIs*
-
-An AI career-guidance platform that turns a user's skills and goals into a personalized roadmap.
-
-* Full-stack application with a Flask backend and a React frontend.
-* LLM-powered mentor chatbot for skill-gap analysis and resume and job-path suggestions.
-* Generates step-by-step career roadmaps with a progress-tracking dashboard.
-
-[Live Demo](https://ai-lifepath-mentor-8j8b.onrender.com/) | [GitHub](https://github.com/kanikasoni019/AI-LifePath-Mentor)
-
 ### Image Encryption & Decryption (AES + Cellular Automata + Pixel Shuffling)
 *Python · Tkinter · NumPy · Pillow · Matplotlib · cryptography*
 
@@ -80,6 +69,17 @@ A desktop dashboard that hides an image as noise in three stages and recovers it
 * Automated tests confirm exact image recovery.
 
 [Live Demo](https://www.youtube.com/watch?v=OnOC4Zd7J4g) | [Source Code](https://github.com/kanikasoni019/image-encryption-aes-ca-shuffling)
+
+### AI LifePath Mentor
+*Python · Flask · React · LLM APIs*
+
+An AI career-guidance platform that turns a user's skills and goals into a personalized roadmap.
+
+* Full-stack application with a Flask backend and a React frontend.
+* LLM-powered mentor chatbot for skill-gap analysis and resume and job-path suggestions.
+* Generates step-by-step career roadmaps with a progress-tracking dashboard.
+
+[GitHub](https://github.com/kanikasoni019/AI-LifePath-Mentor)
 
 ---
 
