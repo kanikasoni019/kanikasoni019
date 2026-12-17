@@ -56,7 +56,7 @@ An AI-powered web app that checks messages and links for scams and tells users w
 * Shows a risk score and a plain-language explanation of the red flags.
 * Includes a community scam-reporting workflow and a threat dashboard.
 
-[Live Demo](https://scamshield-defense.vercel.app/) | [GitHub](https://github.com/kanikasoni019/scamshield-defense)
+[Live Demo](https://www.youtube.com/watch?v=3v3FWScCv_Y) | [GitHub](https://github.com/kanikasoni019/scamshield-defense)
 
 ### AI LifePath Mentor
 *Python · Flask · React · LLM APIs*
